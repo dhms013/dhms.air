@@ -1,5 +1,5 @@
 # -*- encoding=utf8 -*-
-__author__ = "DhimasPramudya"
+__author__ = "dhms"
 
 from airtest.core.api import *
 from airtest.core.api import Template
